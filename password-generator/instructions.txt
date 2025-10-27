@@ -1,0 +1,15 @@
+Zdokeryzuj aplikację
+
+1. Stwórz odpowiedni obraz dla  aplikacji.
+
+2. Uruchom kontener dla każdego utworzonego obrazu, upewniając się, że aplikacja wewnątrz kontenera działa poprawnie i jest używalna.
+
+3. Utwórz ponownie oba kontenery i przypisz nazwy do obu kontenerów.
+
+4. Użyj tych nazw, aby zatrzymać i ponownie uruchomić oba kontenery.
+
+5. Uporządkuj (usuń) wszystkie zatrzymane (i działające) kontenery, uporządkuj wszystkie utworzone obrazy.
+
+6. Przebuduj obrazy - tym razem z przypisanymi nazwami i tagami. (Zwróć uwagę czy optymalnie wykorzystuje warstwy)
+
+7. Uruchom nowe kontenery na podstawie przebudowanych obrazów, upewniając się, że kontenery są automatycznie usuwane po zatrzymaniu.

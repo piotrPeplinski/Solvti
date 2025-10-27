@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Home Page
+{% endblock title %}
+
+{% block content %}
+<h1 class="page-title" id="generator-title">Password Generator</h1>
+<div class="row">
+    <form class="password-form" action="{% url 'password' %}" method="post">
+        <select id="length" name="length" required>
+            <option selected disabled value="">Select length</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+        </select>
+        <div class="form-row">
+            <label for="numbers">Numbers</label>
+            <input name="numbers" type="checkbox" id="numbers">
+        </div>
+        <div class="form-row">
+            <label for="specials">Special characters</label>
+            <input name="specials" type="checkbox" id="specials">
+        </div>
+        {% csrf_token %}
+        <button type="submit">Generate</button>
+    </form>
+</div>
+{% endblock content %}
